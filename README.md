@@ -1,0 +1,1 @@
+# VibeCodingSkills2026
